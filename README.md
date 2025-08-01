@@ -1,0 +1,1 @@
+An AI powered and simple resume analyzer which takes the resum as a text or pdf file and then gives a summary of the resume with highlights and the negative points.
